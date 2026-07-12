@@ -1,0 +1,58 @@
+-- ==========================================
+-- CONSULTA 1
+-- ¿Cuáles son los diagnósticos con mayor tiempo promedio de hospitalización?
+-- ==========================================
+
+SELECT "Medical Condition",
+AVG(julianday("Discharge Date") - julianday("Date of Admission")) AS dias_promedio
+FROM HealthcareDataset
+GROUP BY "Medical Condition"
+ORDER BY dias_promedio DESC;
+
+
+-- ==========================================
+-- CONSULTA 2
+-- ¿Qué diagnósticos son los más frecuentes?
+-- ==========================================
+
+SELECT "Medical Condition",
+COUNT(*) AS total_pacientes
+FROM HealthcareDataset
+GROUP BY "Medical Condition"
+ORDER BY total_pacientes DESC;
+
+
+-- ==========================================
+-- CONSULTA 3
+-- ¿Qué hospitales atienden más pacientes?
+-- ==========================================
+
+SELECT Hospital,
+COUNT(*) AS total_pacientes
+FROM HealthcareDataset
+GROUP BY Hospital
+ORDER BY total_pacientes DESC;
+
+
+-- ==========================================
+-- CONSULTA 4
+-- ¿Cuál es el costo promedio por diagnóstico?
+-- ==========================================
+
+SELECT "Medical Condition",
+AVG("Billing Amount") AS costo_promedio
+FROM HealthcareDataset
+GROUP BY "Medical Condition"
+ORDER BY costo_promedio DESC;
+
+
+-- ==========================================
+-- CONSULTA 5
+-- ¿Qué aseguradoras tienen el mayor monto facturado?
+-- ==========================================
+
+SELECT "Insurance Provider",
+SUM("Billing Amount") AS total_facturado
+FROM HealthcareDataset
+GROUP BY "Insurance Provider"
+ORDER BY total_facturado DESC;
