@@ -1,17 +1,25 @@
 # Análisis de Dataset de Healthcare con SQLite
 
-## 📌 El Problema
+## 📌 Descripción del Proyecto
 
-Proyecto desarrollado con el Healthcare Dataset de Kaggle. Se importó el dataset a SQLite y se realizaron consultas SQL para analizar diagnósticos, tiempos de hospitalización, costos de atención y otros indicadores relevantes del sector salud.
+Este proyecto utiliza el **Healthcare Dataset** de **Kaggle** para demostrar el proceso de importación, consulta y análisis de datos mediante **SQLite**. A partir del conjunto de datos se desarrollaron consultas SQL para responder preguntas de negocio relacionadas con diagnósticos médicos, tiempos de hospitalización, costos de atención, hospitales y aseguradoras.
 
 ## 🛠️ Habilidades Aplicadas
 
-* **Importación de Datos:** Carga de un dataset CSV de Kaggle a una base de datos SQLite.
-* **Gestión de Bases de Datos:** Creación y administración de tablas en DB Browser for SQLite.
-* **Consultas SQL:** Uso de `SELECT`, `GROUP BY`, `ORDER BY`, `COUNT`, `AVG`, `SUM` y funciones de fechas como `julianday()`.
-* **Análisis de Datos:** Desarrollo de consultas para responder preguntas de negocio sobre diagnósticos, hospitalización, costos y aseguradoras.
-* **Control de Versiones:** Documentación y publicación de las consultas SQL en GitHub.
+- Importación de un dataset CSV desde Kaggle a una base de datos SQLite.
+- Creación y administración de tablas utilizando DB Browser for SQLite.
+- Desarrollo de consultas SQL con `SELECT`, `WHERE`, `GROUP BY`, `ORDER BY`, `COUNT`, `AVG`, `SUM` y `julianday()`.
+- Análisis exploratorio de datos para responder preguntas de negocio.
+- Documentación y control de versiones mediante Git y GitHub.
 
-## 🩺 Interpretación Clínica (Kinesiología)
+## 📊 Preguntas de Negocio
 
-Desde una perspectiva de Kinesiología, este análisis permite identificar qué diagnósticos presentan mayores tiempos promedio de hospitalización y cuáles generan una mayor carga para el sistema de salud. Estos hallazgos pueden orientar estrategias de prevención, rehabilitación temprana y planificación de recursos, especialmente en pacientes con enfermedades musculoesqueléticas y otras condiciones que requieren estancias hospitalarias prolongadas.
+- ¿Cuáles son los diagnósticos con mayor tiempo promedio de hospitalización?
+- ¿Qué diagnósticos son los más frecuentes?
+- ¿Qué hospitales atienden la mayor cantidad de pacientes?
+- ¿Qué aseguradoras presentan el mayor monto facturado?
+- ¿Cuál es el costo promedio de atención por diagnóstico?
+
+## 🩺 Aplicación al Sector Salud
+
+El análisis de información clínica permite identificar patrones relevantes en la utilización de los servicios de salud. Desde una perspectiva de Kinesiología, estos resultados pueden contribuir a comprender qué condiciones médicas requieren mayores períodos de hospitalización y apoyar la planificación de estrategias de prevención, rehabilitación y optimización de recursos asistenciales.
