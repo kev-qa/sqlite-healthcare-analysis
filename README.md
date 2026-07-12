@@ -2,7 +2,7 @@
 
 ## 📌 El Problema
 
-Análisis de un dataset de pacientes del sector salud utilizando SQLite para responder preguntas de negocio mediante consultas SQL. El objetivo es identificar patrones relacionados con diagnósticos médicos, tiempos de hospitalización, costos de atención y aseguradoras.
+Proyecto desarrollado con el Healthcare Dataset de Kaggle. Se importó el dataset a SQLite y se realizaron consultas SQL para analizar diagnósticos, tiempos de hospitalización, costos de atención y otros indicadores relevantes del sector salud.
 
 ## 🛠️ Habilidades Aplicadas
 
